@@ -5,4 +5,15 @@
     <string name="favorites">Избранное</string>
     <string name="settings">Настройки</string>
     <string name="back">Назад</string>
+    <string name="clear_query">Очистить запрос</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="share_app">Поделиться приложением</string>
+    <string name="write_developers">Написать разработчикам</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="share_message">Playlist Maker — https://github.com/bagautt1/PlaylistMaker</string>
+    <string name="developer_email" translatable="false">bagaauttdinova@mail.ru</string>
+    <string name="email_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="offer_url" translatable="false">https://yandex.ru/legal/practicum_offer/ru/</string>
+    <string name="no_handler">На устройстве нет приложения для этого действия</string>
 </resources>

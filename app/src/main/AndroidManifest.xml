@@ -6,27 +6,12 @@
         android:theme="@style/Theme.PlaylistMaker">
         <activity
             android:name=".MainActivity"
+            android:windowSoftInputMode="adjustResize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".SearchActivity"
-            android:exported="false"
-            android:label="@string/search" />
-        <activity
-            android:name=".PlaylistsActivity"
-            android:exported="false"
-            android:label="@string/playlists" />
-        <activity
-            android:name=".FavoritesActivity"
-            android:exported="false"
-            android:label="@string/favorites" />
-        <activity
-            android:name=".SettingsActivity"
-            android:exported="false"
-            android:label="@string/settings" />
     </application>
 </manifest>

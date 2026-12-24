@@ -29,15 +29,15 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-internal enum class Section(@param:StringRes val title: Int, val icon: ImageVector) {
-    SEARCH(R.string.search, Icons.Default.Search),
-    PLAYLISTS(R.string.playlists, Icons.Default.LibraryMusic),
-    FAVORITES(R.string.favorites, Icons.Outlined.FavoriteBorder),
-    SETTINGS(R.string.settings, Icons.Default.Settings)
+private enum class Section(val screen: Screen, @param:StringRes val title: Int, val icon: ImageVector) {
+    SEARCH(Screen.SEARCH, R.string.search, Icons.Default.Search),
+    PLAYLISTS(Screen.PLAYLISTS, R.string.playlists, Icons.Default.LibraryMusic),
+    FAVORITES(Screen.FAVORITES, R.string.favorites, Icons.Outlined.FavoriteBorder),
+    SETTINGS(Screen.SETTINGS, R.string.settings, Icons.Default.Settings)
 }
 
 @Composable
-internal fun MainScreen(onSectionClick: (Section) -> Unit) {
+internal fun MainScreen(onSectionClick: (Screen) -> Unit) {
     Column(
         Modifier.fillMaxSize()
             .background(colorResource(R.color.blue))
@@ -61,7 +61,7 @@ internal fun MainScreen(onSectionClick: (Section) -> Unit) {
                 .padding(top = 8.dp)
         ) {
             Section.entries.forEach { section ->
-                MenuRow(section) { onSectionClick(section) }
+                MenuRow(section) { onSectionClick(section.screen) }
             }
         }
     }
