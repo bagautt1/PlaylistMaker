@@ -8,6 +8,7 @@ import androidx.compose.runtime.remember
 import androidx.navigation.compose.rememberNavController
 import com.google.gson.Gson
 import org.koin.androidx.viewmodel.ext.android.viewModel
+import ru.bagautt1.playlistmaker.ui.PlaylistHost
 import ru.bagautt1.playlistmaker.ui.view_model.SearchViewModel
 
 class MainActivity : ComponentActivity() {

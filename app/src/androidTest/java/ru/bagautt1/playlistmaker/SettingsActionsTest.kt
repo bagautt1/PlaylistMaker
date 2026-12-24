@@ -1,6 +1,7 @@
 package ru.bagautt1.playlistmaker
 
 import android.content.Intent
+import ru.bagautt1.playlistmaker.ui.SettingsContent
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -30,7 +31,7 @@ class SettingsActionsTest {
         val send = checkNotNull(IntentCompat.getParcelableExtra(chooser, Intent.EXTRA_INTENT, Intent::class.java))
         assertEquals(Intent.ACTION_SEND, send.action)
         assertEquals("text/plain", send.type)
-        assertEquals("Playlist Maker — https://github.com/bagautt1/PlaylistMaker", send.getStringExtra(Intent.EXTRA_TEXT))
+        assertEquals("Попробуй Playlist Maker! Найди любимые треки по названию или исполнителю.", send.getStringExtra(Intent.EXTRA_TEXT))
     }
 
     @Test

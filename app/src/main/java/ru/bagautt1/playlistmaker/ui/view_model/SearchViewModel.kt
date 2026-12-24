@@ -3,7 +3,9 @@ package ru.bagautt1.playlistmaker.ui.view_model
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -21,18 +23,15 @@ class SearchViewModel(private val trackRepository: TracksRepository) : ViewModel
         searchJob = viewModelScope.launch {
             _searchScreenState.value = SearchState.Searching
             try {
-                val tracks = trackRepository.searchTracksContains(query)
-                ensureActive()
-                _searchScreenState.value = if (tracks.isEmpty()) {
-                    SearchState.Fail(SearchState.Reason.NO_RESULTS)
-                } else {
-                    SearchState.Success(tracks)
+                val tracks = withContext(Dispatchers.IO) {
+                    trackRepository.searchTracksContains(query)
                 }
+                _searchScreenState.value = SearchState.Success(tracks)
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (_: Exception) {
                 ensureActive()
-                _searchScreenState.value = SearchState.Fail(SearchState.Reason.REQUEST_ERROR)
+                _searchScreenState.value = SearchState.Fail
             }
         }
     }

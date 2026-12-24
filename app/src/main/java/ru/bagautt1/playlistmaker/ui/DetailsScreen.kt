@@ -1,4 +1,4 @@
-package ru.bagautt1.playlistmaker
+package ru.bagautt1.playlistmaker.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -16,6 +16,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import ru.bagautt1.playlistmaker.R
 import ru.bagautt1.playlistmaker.domain.model.Track
 
 @Composable

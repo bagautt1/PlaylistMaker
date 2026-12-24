@@ -1,4 +1,4 @@
-package ru.bagautt1.playlistmaker
+package ru.bagautt1.playlistmaker.ui
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -25,6 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import ru.bagautt1.playlistmaker.R
 
 @Composable
 internal fun SettingsScreen(onBack: () -> Unit) {

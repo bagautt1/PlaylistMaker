@@ -1,4 +1,4 @@
-package ru.bagautt1.playlistmaker
+package ru.bagautt1.playlistmaker.ui
 
 import android.app.Activity
 import android.net.Uri
@@ -11,6 +11,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import com.google.gson.Gson
+import ru.bagautt1.playlistmaker.R
 import ru.bagautt1.playlistmaker.domain.model.Track
 import ru.bagautt1.playlistmaker.ui.view_model.SearchViewModel
 

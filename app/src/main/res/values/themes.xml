@@ -10,4 +10,5 @@
         <item name="android:statusBarColor">@color/blue</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
+    <color name="error_text">#B3261E</color>
 </resources>
