@@ -16,4 +16,10 @@
     <string name="email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
     <string name="offer_url" translatable="false">https://yandex.ru/legal/practicum_offer/ru/</string>
     <string name="no_handler">На устройстве нет приложения для этого действия</string>
+    <string name="run_search">Найти треки</string>
+    <string name="track_details">О треке</string>
+    <string name="track_duration">Длительность</string>
+    <string name="no_tracks">Ничего не найдено</string>
+    <string name="search_error">Ошибка при поиске</string>
+    <string name="retry">Повторить</string>
 </resources>
