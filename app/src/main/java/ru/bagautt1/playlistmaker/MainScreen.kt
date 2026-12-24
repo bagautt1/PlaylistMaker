@@ -29,7 +29,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-internal enum class Section(@StringRes val title: Int, val icon: ImageVector) {
+internal enum class Section(@param:StringRes val title: Int, val icon: ImageVector) {
     SEARCH(R.string.search, Icons.Default.Search),
     PLAYLISTS(R.string.playlists, Icons.Default.LibraryMusic),
     FAVORITES(R.string.favorites, Icons.Outlined.FavoriteBorder),
