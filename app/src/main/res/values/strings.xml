@@ -10,7 +10,7 @@
     <string name="share_app">Поделиться приложением</string>
     <string name="write_developers">Написать разработчикам</string>
     <string name="user_agreement">Пользовательское соглашение</string>
-    <string name="share_message">Playlist Maker — https://github.com/bagautt1/PlaylistMaker</string>
+    <string name="share_message">Попробуй Playlist Maker! Найди любимые треки по названию или исполнителю.</string>
     <string name="developer_email" translatable="false">bagaauttdinova@mail.ru</string>
     <string name="email_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
     <string name="email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
@@ -22,4 +22,5 @@
     <string name="no_tracks">Ничего не найдено</string>
     <string name="search_error">Ошибка при поиске</string>
     <string name="retry">Повторить</string>
+    <string name="enter_query">Введите строку для поиска</string>
 </resources>

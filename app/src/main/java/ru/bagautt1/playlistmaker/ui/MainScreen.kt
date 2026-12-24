@@ -1,4 +1,4 @@
-package ru.bagautt1.playlistmaker
+package ru.bagautt1.playlistmaker.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
@@ -28,6 +28,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import ru.bagautt1.playlistmaker.R
 
 private enum class Section(val screen: Screen, @param:StringRes val title: Int, val icon: ImageVector) {
     SEARCH(Screen.SEARCH, R.string.search, Icons.Default.Search),

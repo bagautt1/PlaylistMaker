@@ -1,4 +1,4 @@
-package ru.bagautt1.playlistmaker
+package ru.bagautt1.playlistmaker.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
@@ -12,13 +12,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.semantics.heading
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import ru.bagautt1.playlistmaker.R
 
 @Composable
 internal fun SectionScreen(
