@@ -1,0 +1,11 @@
+<resources>
+    <color name="blue">#3772E7</color>
+    <color name="ink">#1A1B22</color>
+    <color name="arrow">#AEAFB4</color>
+    <style name="Theme.PlaylistMaker" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">@color/blue</item>
+        <item name="android:statusBarColor">@color/blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
